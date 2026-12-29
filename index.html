@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MT-07 라이더 실제 사용 장비 | 헬멧 턱캠 · DJI Mic 3 · GPS HUD · 세나 R35</title>
+<meta name="description" content="야마하 MT-07 라이더가 실제로 쓰는 장비 모음. DJI Osmo Action 6 헬멧 턱캠 세팅, DJI Mic 3 배기음 녹음, DJI GPS 블루투스 리모컨 HUD, 세나 R35 메시 인터콤.">
+<meta name="keywords" content="MT-07 헬멧 턱캠, DJI Osmo Action 6 세팅, DJI Mic 3 배기음, DJI GPS 블루투스 리모컨 HUD, 세나 R35 메시 인터콤, MT-07 장비, 라이더 장비">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0d0f12">
+<link rel="canonical" href="https://rhdsm.github.io/mto7-ge-r/">
+<meta property="og:title" content="MT-07 라이더 실제 사용 장비">
+<meta property="og:description" content="헬멧 턱캠 · 주행 사운드 · GPS HUD · 인터콤 — DJI Osmo Action 6, DJI Mic 3, DJI GPS 블루투스 리모컨, 세나 R35">
+<meta property="og:url" content="https://rhdsm.github.io/mto7-ge-r/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MT-07 Rider Gear">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="MT-07 라이더 실제 사용 장비">
+<meta name="twitter:description" content="헬멧 턱캠 · 주행 사운드 · GPS HUD · 인터콤 — DJI Osmo Action 6, DJI Mic 3, DJI GPS 블루투스 리모컨, 세나 R35">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+  :root{
+    --bg:#0d0f12;
+    --bg-soft:#14171c;
+    --line:#232830;
+    --lime:#c6ff00;
+    --text:#f2f5f7;
+    --muted:#8b94a0;
+    --radius:18px;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  body{
+    background:
+      radial-gradient(680px 340px at 50% -80px, rgba(198,255,0,.14), transparent 70%),
+      var(--bg);
+    color:var(--text);
+    font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;
+    font-size:16px;
+    line-height:1.5;
+    min-height:100vh;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{
+    max-width:420px;
+    margin:0 auto;
+    padding:18px 16px 48px;
+  }
+
+  /* ── 법적 필수 고지 (쿠팡 파트너스 대가성 문구) ── */
+  .disclosure{
+    display:flex;
+    gap:8px;
+    align-items:flex-start;
+    background:rgba(198,255,0,.08);
+    border:1px solid rgba(198,255,0,.38);
+    border-radius:14px;
+    padding:11px 13px;
+    font-size:12.5px;
+    line-height:1.45;
+    color:#e2f2b4;
+    font-weight:600;
+    letter-spacing:-.01em;
+  }
+  .disclosure svg{flex:none;width:16px;height:16px;margin-top:1px;color:var(--lime)}
+
+  /* ── 헤더 ── */
+  header{padding:26px 2px 6px}
+  .eyebrow{
+    display:inline-flex;
+    align-items:center;
+    gap:6px;
+    font-size:11.5px;
+    font-weight:800;
+    letter-spacing:.14em;
+    color:var(--lime);
+    text-transform:uppercase;
+    margin:0 0 10px;
+  }
+  .eyebrow::before{
+    content:"";
+    width:18px;height:2px;border-radius:2px;background:var(--lime);
+  }
+  h1{
+    margin:0 0 8px;
+    font-size:27px;
+    line-height:1.25;
+    font-weight:800;
+    letter-spacing:-.03em;
+    color:#fff;
+  }
+  h1 em{font-style:normal;color:var(--lime)}
+  .sub{
+    margin:0 0 12px;
+    color:var(--muted);
+    font-size:14.5px;
+    font-weight:500;
+  }
+  .badge{
+    display:inline-flex;
+    align-items:center;
+    gap:6px;
+    font-size:12px;
+    font-weight:700;
+    color:#c9d1da;
+    background:var(--bg-soft);
+    border:1px solid var(--line);
+    border-radius:999px;
+    padding:5px 11px;
+  }
+  .badge b{color:var(--lime);font-weight:800}
+
+  /* ── 섹션 제목 ── */
+  .sec-head{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    margin:28px 2px 12px;
+  }
+  .sec-head h2{
+    margin:0;
+    font-size:15px;
+    font-weight:800;
+    letter-spacing:-.01em;
+    color:#fff;
+  }
+  .sec-head span{
+    font-size:11px;
+    font-weight:700;
+    letter-spacing:.08em;
+    color:var(--muted);
+  }
+
+  /* ── 장비 카드 (큰 터치 버튼) ── */
+  .cards{display:flex;flex-direction:column;gap:12px}
+  .card{
+    position:relative;
+    display:flex;
+    align-items:center;
+    gap:14px;
+    padding:16px 14px;
+    background:linear-gradient(180deg,#161a20,#12151a);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    color:inherit;
+    text-decoration:none;
+    box-shadow:0 6px 18px rgba(0,0,0,.28);
+    transition:transform .12s ease, border-color .15s ease, box-shadow .15s ease;
+    min-height:84px;
+  }
+  .card:hover,.card:focus-visible{
+    border-color:rgba(198,255,0,.75);
+    box-shadow:0 8px 24px rgba(198,255,0,.12);
+    outline:none;
+  }
+  .card:active{transform:scale(.98)}
+  .card .ico{
+    flex:none;
+    width:52px;height:52px;
+    border-radius:14px;
+    display:grid;place-items:center;
+    background:rgba(198,255,0,.10);
+    border:1px solid rgba(198,255,0,.28);
+    color:var(--lime);
+  }
+  .card .ico svg{width:26px;height:26px}
+  .card .txt{flex:1;min-width:0}
+  .card .num{
+    font-size:10.5px;
+    font-weight:800;
+    letter-spacing:.1em;
+    color:var(--lime);
+    opacity:.85;
+    margin-bottom:2px;
+  }
+  .card .name{
+    display:block;
+    font-size:17.5px;
+    font-weight:800;
+    letter-spacing:-.02em;
+    color:#fff;
+    line-height:1.3;
+  }
+  .card .desc{
+    display:block;
+    margin-top:3px;
+    font-size:12.5px;
+    font-weight:500;
+    color:var(--muted);
+    line-height:1.4;
+  }
+  .card .go{
+    flex:none;
+    width:34px;height:34px;
+    border-radius:50%;
+    display:grid;place-items:center;
+    background:var(--lime);
+    color:#0d0f12;
+  }
+  .card .go svg{width:16px;height:16px}
+
+  /* ── 채널 링크 (하단 작은 버튼) ── */
+  .channels{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:10px;
+  }
+  .ch{
+    display:flex;
+    align-items:center;
+    gap:9px;
+    padding:11px 12px;
+    background:var(--bg-soft);
+    border:1px solid var(--line);
+    border-radius:13px;
+    text-decoration:none;
+    color:#dfe5ea;
+    transition:border-color .15s ease, transform .12s ease;
+    min-height:52px;
+  }
+  .ch:hover,.ch:focus-visible{border-color:rgba(198,255,0,.6);outline:none}
+  .ch:active{transform:scale(.97)}
+  .ch svg{flex:none;width:19px;height:19px;color:var(--lime)}
+  .ch .ch-txt{display:flex;flex-direction:column;min-width:0}
+  .ch .ch-txt b{font-size:12.5px;font-weight:800;line-height:1.2;color:#fff}
+  .ch .ch-txt small{font-size:10.5px;color:var(--muted);font-weight:500;line-height:1.35;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+  footer{
+    margin-top:30px;
+    text-align:center;
+    font-size:11px;
+    line-height:1.7;
+    color:#5f6873;
+  }
+  footer b{color:#8b94a0;font-weight:700}
+
+  @media (max-width:360px){
+    h1{font-size:23px}
+    .channels{grid-template-columns:1fr}
+  }
+  .intro{
+    margin:14px 2px 0;
+    font-size:13px;
+    line-height:1.65;
+    color:#a8b2bd;
+    font-weight:450;
+  }
+  .intro b{color:#dfe5ea;font-weight:700}
+
+  /* ── FAQ (GEO·검색 인용용) ── */
+  .faq{display:flex;flex-direction:column;gap:10px}
+  .faq-item{
+    background:var(--bg-soft);
+    border:1px solid var(--line);
+    border-radius:14px;
+    padding:14px 15px;
+  }
+  .faq-q{
+    margin:0 0 7px;
+    font-size:14px;
+    font-weight:800;
+    letter-spacing:-.01em;
+    color:#fff;
+    line-height:1.4;
+    display:flex;
+    gap:8px;
+    align-items:flex-start;
+  }
+  .faq-q span{color:var(--lime);font-weight:900;flex:none}
+  .faq-a{
+    margin:0;
+    padding-left:18px;
+    font-size:12.5px;
+    line-height:1.65;
+    color:#a8b2bd;
+  }
+  .faq-a b{color:#dfe5ea;font-weight:700}
+</style>
+
+<!-- ══════════════════════════════════════════════════════════
+     JSON-LD 구조화 데이터 (SEO · GEO)
+     · ItemList → 각 장비 Product (이름·설명·URL 만. 가격·평점은 넣지 않음!)
+     · FAQPage → 아래 보이는 FAQ 섹션과 동일 문구
+     ══════════════════════════════════════════════════════════ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://rhdsm.github.io/mto7-ge-r/#webpage",
+      "url": "https://rhdsm.github.io/mto7-ge-r/",
+      "name": "MT-07 라이더 실제 사용 장비",
+      "description": "야마하 MT-07 라이더가 실제로 쓰는 장비 모음. DJI Osmo Action 6 헬멧 턱캠 세팅, DJI Mic 3 배기음 녹음, DJI GPS 블루투스 리모컨 HUD, 세나 R35 메시 인터콤.",
+      "inLanguage": "ko-KR",
+      "isPartOf": { "@type": "WebSite", "name": "MT-07 Rider Gear", "url": "https://rhdsm.github.io/mto7-ge-r/" }
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://rhdsm.github.io/mto7-ge-r/#gear-list",
+      "name": "MT-07 라이더 실제 사용 장비 4종",
+      "numberOfItems": 4,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@type": "Product",
+            "name": "DJI Osmo Action 6",
+            "description": "헬멧 턱캠 · 1/1.1형 센서 · 4K",
+            "url": "https://link.coupang.com/a/jSZWVtRojI",
+            "brand": { "@type": "Brand", "name": "DJI" },
+            "category": "Action Camera"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "Product",
+            "name": "DJI Mic 3",
+            "description": "주행 배기음 · 무선 마이크",
+            "url": "https://link.coupang.com/a/jSZ9efleWy",
+            "brand": { "@type": "Brand", "name": "DJI" },
+            "category": "Wireless Microphone"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@type": "Product",
+            "name": "DJI GPS 블루투스 리모컨",
+            "description": "핸들 촬영 · 속도/고도/거리 HUD",
+            "url": "https://link.coupang.com/a/jS0aWXLb6i",
+            "brand": { "@type": "Brand", "name": "DJI" },
+            "category": "Camera Remote Control"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@type": "Product",
+            "name": "세나 R35",
+            "description": "메시 인터콤 3.0 · IPX7 방수",
+            "url": "https://link.coupang.com/a/jS0wW6b02e",
+            "brand": { "@type": "Brand", "name": "SENA" },
+            "category": "Motorcycle Mesh Intercom"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://rhdsm.github.io/mto7-ge-r/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "헬멧 턱캠으로 어떤 카메라를 쓰나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "DJI Osmo Action 6을 헬멧 턱캠으로 씁니다. 1/1.1형 센서, 4K 촬영을 지원합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "속도·고도·거리 HUD는 어떻게 찍나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "DJI GPS 블루투스 리모컨으로 핸들에서 촬영조작을 하며 속도·고도·거리 HUD를 기록합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "주행 중 배기음은 어떤 마이크로 녹음하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "DJI Mic 3 무선 마이크로 주행 중 배기음을 녹음합니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<main class="wrap">
+
+  <!-- ══════════════════════════════════════════════════════════
+       법적 필수 고지 : 문구는 절대 변경·삭제하지 말 것
+       ══════════════════════════════════════════════════════════ -->
+  <div class="disclosure" role="note" aria-label="쿠팡 파트너스 고지">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+    <span>이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span>
+  </div>
+
+  <!-- ══════════════════════════════════════════════════════════
+       헤더
+       ══════════════════════════════════════════════════════════ -->
+  <header>
+    <p class="eyebrow">MT-07 · Rider Gear</p>
+    <h1>MT-07 라이더 <em>실제 사용 장비</em></h1>
+    <p class="sub">헬멧 턱캠 · 주행 사운드 · GPS HUD · 인터콤</p>
+    <span class="badge">@kong_t_s · Korea 🇰🇷</span>
+    <p class="intro">야마하 <b>MT-07</b>을 타며 실제로 쓰는 라이더 장비입니다. <b>헬멧 턱캠</b>은 DJI Osmo Action 6 세팅으로, <b>주행 배기음</b>은 DJI Mic 3로 녹음하고, <b>속도·고도·거리 HUD</b>는 DJI GPS 블루투스 리모컨으로 찍습니다. 인터콤은 <b>세나 R35 메시 인터콤</b>을 씁니다.</p>
+  </header>
+
+  <!-- ══════════════════════════════════════════════════════════
+       실제 사용 장비 (새 장비 추가 : 아래 <a class="card"> 블록 하나를 복사해서
+       아이콘·번호·이름·설명·href 만 바꾸면 됨)
+       ══════════════════════════════════════════════════════════ -->
+  <div class="sec-head">
+    <h2>실제 사용 장비 4종</h2>
+    <span>GEAR 01–04</span>
+  </div>
+  <div class="cards">
+
+    <!-- 장비 01 : DJI Osmo Action 6 -->
+    <a class="card" href="https://link.coupang.com/a/jSZWVtRojI" target="_blank" rel="sponsored noopener noreferrer" aria-label="DJI Osmo Action 6 — 쿠팡에서 보기">
+      <span class="ico" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="6" width="19" height="13" rx="3"/><circle cx="12" cy="12.5" r="3.6"/><path d="M17.5 9h.01"/><path d="M6.5 6V4.5h5V6"/></svg>
+      </span>
+      <span class="txt">
+        <span class="num">NO.01 · ACTION CAM</span>
+        <span class="name">DJI Osmo Action 6</span>
+        <span class="desc">헬멧 턱캠 · 1/1.1형 센서 · 4K</span>
+      </span>
+      <span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></span>
+    </a>
+
+    <!-- 장비 02 : DJI Mic 3 -->
+    <a class="card" href="https://link.coupang.com/a/jSZ9efleWy" target="_blank" rel="sponsored noopener noreferrer" aria-label="DJI Mic 3 — 쿠팡에서 보기">
+      <span class="ico" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2.5" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0"/><path d="M12 17.5v4"/><path d="M8.5 21.5h7"/></svg>
+      </span>
+      <span class="txt">
+        <span class="num">NO.02 · WIRELESS MIC</span>
+        <span class="name">DJI Mic 3</span>
+        <span class="desc">주행 배기음 · 무선 마이크</span>
+      </span>
+      <span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></span>
+    </a>
+
+    <!-- 장비 03 : DJI GPS 블루투스 리모컨 -->
+    <a class="card" href="https://link.coupang.com/a/jS0aWXLb6i" target="_blank" rel="sponsored noopener noreferrer" aria-label="DJI GPS 블루투스 리모컨 — 쿠팡에서 보기">
+      <span class="ico" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2.6"/><path d="M12 4.5a7.5 7.5 0 0 1 7.5 7.5"/><path d="M4.5 12A7.5 7.5 0 0 1 12 4.5"/><path d="M12 19.5a7.5 7.5 0 0 1-7.5-7.5"/><path d="M19.5 12a7.5 7.5 0 0 1-7.5 7.5"/><path d="M12 2v2.5"/><path d="M12 19.5V22"/></svg>
+      </span>
+      <span class="txt">
+        <span class="num">NO.03 · GPS REMOTE</span>
+        <span class="name">DJI GPS 블루투스 리모컨</span>
+        <span class="desc">핸들 촬영 · 속도/고도/거리 HUD</span>
+      </span>
+      <span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></span>
+    </a>
+
+    <!-- 장비 04 : 세나 R35 -->
+    <a class="card" href="https://link.coupang.com/a/jS0wW6b02e" target="_blank" rel="sponsored noopener noreferrer" aria-label="세나 R35 — 쿠팡에서 보기">
+      <span class="ico" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14a8 8 0 0 1 16 0"/><rect x="2.5" y="13.5" width="4.5" height="7" rx="2"/><rect x="17" y="13.5" width="4.5" height="7" rx="2"/><path d="M19.2 20.5a3.5 3.5 0 0 1-3.4 2.2H13"/></svg>
+      </span>
+      <span class="txt">
+        <span class="num">NO.04 · MESH INTERCOM</span>
+        <span class="name">세나 R35</span>
+        <span class="desc">메시 인터콤 3.0 · IPX7 방수</span>
+      </span>
+      <span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></span>
+    </a>
+
+  </div>
+
+  <!-- ══════════════════════════════════════════════════════════
+       FAQ (GEO·AI 검색 인용용 — 사실만. 위 JSON-LD FAQPage와 문구를 맞출 것)
+       ══════════════════════════════════════════════════════════ -->
+  <div class="sec-head">
+    <h2>자주 묻는 질문 · FAQ</h2>
+    <span>GEAR Q&amp;A</span>
+  </div>
+  <section class="faq" aria-label="자주 묻는 질문">
+    <div class="faq-item">
+      <h3 class="faq-q"><span>Q.</span>헬멧 턱캠으로 어떤 카메라를 쓰나요?</h3>
+      <p class="faq-a"><b>DJI Osmo Action 6</b>을 헬멧 턱캠으로 씁니다. 1/1.1형 센서, 4K 촬영을 지원합니다.</p>
+    </div>
+    <div class="faq-item">
+      <h3 class="faq-q"><span>Q.</span>속도·고도·거리 HUD는 어떻게 찍나요?</h3>
+      <p class="faq-a"><b>DJI GPS 블루투스 리모컨</b>으로 핸들에서 촬영조작을 하며 속도·고도·거리 HUD를 기록합니다.</p>
+    </div>
+    <div class="faq-item">
+      <h3 class="faq-q"><span>Q.</span>주행 중 배기음은 어떤 마이크로 녹음하나요?</h3>
+      <p class="faq-a"><b>DJI Mic 3</b> 무선 마이크로 주행 중 배기음을 녹음합니다.</p>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════════
+       채널 링크 (하단 작은 버튼)
+       ══════════════════════════════════════════════════════════ -->
+  <div class="sec-head">
+    <h2>채널 · FOLLOW</h2>
+    <span>@kong_t_s</span>
+  </div>
+  <div class="channels">
+
+    <!-- YouTube -->
+    <a class="ch" href="https://www.youtube.com/@kts4865" target="_blank" rel="noopener noreferrer" aria-label="YouTube @kts4865">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 12s0-3.9-.5-5.7a3 3 0 0 0-2.1-2.1C18.6 3.7 12 3.7 12 3.7s-6.6 0-8.4.5a3 3 0 0 0-2.1 2.1C1 8.1 1 12 1 12s0 3.9.5 5.7a3 3 0 0 0 2.1 2.1c1.8.5 8.4.5 8.4.5s6.6 0 8.4-.5a3 3 0 0 0 2.1-2.1C23 15.9 23 12 23 12zM9.75 15.5v-7l6 3.5-6 3.5z"/></svg>
+      <span class="ch-txt"><b>YouTube</b><small>@kts4865</small></span>
+    </a>
+
+    <!-- Instagram -->
+    <a class="ch" href="https://www.instagram.com/kong_t_s" target="_blank" rel="noopener noreferrer" aria-label="Instagram @kong_t_s">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg>
+      <span class="ch-txt"><b>Instagram</b><small>@kong_t_s</small></span>
+    </a>
+
+    <!-- Threads -->
+    <a class="ch" href="https://www.threads.com/@kong_t_s" target="_blank" rel="noopener noreferrer" aria-label="Threads @kong_t_s">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21a9 9 0 1 0-9-9"/><path d="M12 13.5c0-1.7 1.3-2.8 3-2.8 2 0 3.5 1.4 3.5 4 0 2.7-1.9 4.3-4 4.3-1.8 0-3.1-1-3.4-2.4"/><path d="M7.5 13c.3-2 1.8-3.5 4.3-3.5 2.5 0 4 1.4 4.2 3"/></svg>
+      <span class="ch-txt"><b>Threads</b><small>@kong_t_s</small></span>
+    </a>
+
+    <!-- Facebook -->
+    <a class="ch" href="https://www.facebook.com/guwapoLeeminho" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.6-1.5h1.5V4.4c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2H7.5v3h2.4V21h3.6z"/></svg>
+      <span class="ch-txt"><b>Facebook</b><small>guwapoLeeminho</small></span>
+    </a>
+
+  </div>
+
+  <footer>
+    <b>MT-07 · 천안 바이켄조이</b> · @kong_t_s<br>
+    장비 링크는 쿠팡 파트너스 활동의 일환으로 일정액의 수수료를 제공받습니다.
+  </footer>
+
+</main>
+</body>
+</html>

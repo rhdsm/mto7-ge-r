@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rhdsm.github.io/mto7-ge-r/sitemap.xml
